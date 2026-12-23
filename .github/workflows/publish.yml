@@ -20,6 +20,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - name: Set the author's contact address
+        # n8n sends its ownership check to this address, so it must receive mail.
+        run: |
+          if [ -n "$AUTHOR_EMAIL" ]; then npm pkg set "author.email=$AUTHOR_EMAIL"; fi
+        env:
+          AUTHOR_EMAIL: ${{ secrets.AUTHOR_EMAIL }}
       - name: Release
         # Without the NPM_TOKEN secret, npm uses trusted publishing (OIDC).
         run: |
