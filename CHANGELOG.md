@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Contact address of the package author updated. No change to the node.
+
 ## 0.1.1
 
 - Publishing fix only: the package is now declared public.
