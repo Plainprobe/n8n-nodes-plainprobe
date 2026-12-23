@@ -1,8 +1,11 @@
 {
   "name": "n8n-nodes-plainprobe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node to get YouTube transcripts from videos, channels, playlists and searches, as text, timestamps or RAG chunks",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://github.com/Plainprobe/n8n-nodes-plainprobe",
   "keywords": [
     "n8n-community-node-package",
